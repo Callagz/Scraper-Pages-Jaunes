@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.DS_Store
+
+# Données générées par le pipeline de scraping (ne doivent jamais être commitées)
+outputs/
+*.tsv
+screenshots/
+
+# Configuration locale de l'éditeur/agent (spécifique à chaque machine)
+.claude/settings.local.json
+
+# Documentation interne (non destinée au repo public)
+test/
+CLAUDE.md
+ANTI-DETECTION.md
